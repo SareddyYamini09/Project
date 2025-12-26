@@ -1,0 +1,61 @@
+* { 
+    margin: 0; 
+    padding: 0;
+     box-sizing: border-box; 
+    }
+body { 
+    font-family: 'Segoe UI', sans-serif;
+     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; 
+    }
+.login-container, .dashboard { 
+    max-width: 1200px; 
+    margin: 2rem auto; 
+    padding: 2rem; 
+    background: white; 
+    border-radius: 15px; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1); 
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse;
+     margin: 1rem 0; 
+    }
+th, td { padding: 12px; 
+    text-align: left; 
+    border-bottom: 1px solid #eee; 
+}
+th { 
+    background: #f8f9fa; 
+    font-weight: 600; 
+}
+button { 
+    background: #007bff;
+     color: white;
+      border: none; 
+      padding: 10px 20px;
+       border-radius: 8px; 
+       cursor: pointer; 
+    }
+button:hover { 
+    background: #0056b3; 
+}
+form { 
+    display: grid;
+     gap: 1rem; max-width: 500px; 
+    }
+input, select, textarea { 
+    padding: 12px;
+     border: 1px solid #ddd; 
+     border-radius: 8px; font-size: 16px; 
+    }
+.achievement-card { 
+    background: #f8f9fa; 
+    padding: 1.5rem;
+     margin: 1rem 0;
+      border-radius: 10px;
+       border-left: 5px solid #007bff; 
+    }
+
+/* Mobile Responsive */
+@media (max-width: 768px) { .dashboard { margin: 1rem; padding: 1rem; } table { font-size: 14px; } }

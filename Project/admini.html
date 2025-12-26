@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+    <h2>Admin: Manage Achievements</h2>
+    <form id="achievementForm">
+        <input type="text" id="studentName" placeholder="Student Name">
+        <input type="text" id="title" placeholder="Achievement Title">
+        <select id="type"><option>Award</option><option>Participation</option></select>
+        <input type="date" id="date">
+        <textarea id="description" placeholder="Description"></textarea>
+        <button type="submit">Add Achievement</button>
+    </form>
+    
+    <table id="achievementsTable">
+        <thead><tr><th>Student</th><th>Title</th><th>Type</th><th>Date</th><th>Actions</th></tr></thead>
+        <tbody></tbody>
+    </table>
+    
+    <button onclick="exportCSV()">Export Report (CSV)</button>
+</div>
+
+</body>
+</html>

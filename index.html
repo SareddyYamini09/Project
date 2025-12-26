@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Student Extracurricular Achievements</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1>Student Extracurricular Achievements Portal</h1>
+    <nav>
+        <button onclick="showSection('adminSection')">Admin Panel</button>
+        <button onclick="showSection('studentSection')">Student View</button>
+    </nav>
+</header>
+
+<!-- ADMIN PANEL -->
+<section id="adminSection" class="hidden section-card">
+    <h2>Admin Panel</h2>
+
+    <input type="password" id="adminPass" placeholder="Enter Admin Password" />
+    <button onclick="loginAdmin()">Login</button>
+
+    <div id="adminControls" class="hidden">
+        <h3>Add Student Achievement</h3>
+
+        <input type="text" id="studentName" placeholder="Student Name" />
+        <input type="text" id="studentClass" placeholder="Class / Grade" />
+        <input type="text" id="studentRoll" placeholder="Roll Number" />
+        <input type="text" id="activity" placeholder="Activity Name" />
+        <input type="text" id="achievement" placeholder="Achievement" />
+        <input type="date" id="achieveDate" />
+        <textarea id="remarks" placeholder="Remarks"></textarea>
+        <button onclick="addAchievement()">Add Achievement</button>
+    </div>
+</section>
+
+<!-- STUDENT VIEW -->
+<section id="studentSection" class="hidden section-card">
+    <h2>Student Dashboard</h2>
+
+    <input type="text" id="searchStudent" placeholder="Enter Student Name" />
+    <select id="filterActivity">
+        <option value="">Filter by Activity</option>
+        <option>Science & Tech Club</option>
+        <option>Football Team</option>
+        <option>Art Club</option>
+        <option>Computer Club</option>
+    </select>
+
+    <select id="filterYear">
+        <option value="">Filter by Year</option>
+        <option>2022</option>
+        <option>2023</option>
+        <option>2024</option>
+        <option>2025</option>
+        <option>2026</option>
+    </select>
+
+    <button onclick="searchAchievements()">Search</button>
+
+    <div id="result"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
